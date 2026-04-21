@@ -1,0 +1,1 @@
+This project performs Exploratory Data Analysis (EDA) using Python to understand the dataset and its structure. It includes data cleaning, handling missing values, and analyzing distributions and relationships using visualizations. The analysis helps identify patterns, trends, and insights for better decision-making and further modeling.
